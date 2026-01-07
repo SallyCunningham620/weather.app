@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+</head>
+<body>
+    <h1>Find a locations Weather App</h1>
+     <form class="search-form" id="search-form">
+        <label for="location">
+            <span>Search for a locations weather:</span>
+            <input type="text" id="search-term" name="search" maxlength="50" placeholder="ex: London"/>
+            <span class="error" id="error" aria-live="polite"></span>
+        </label>
+        <button type="submit" class="search-btn" id="search-btn">Search</button>
+    </form>
+    <div class="weather-div" id="weather-div">
+        <div class="main-info">
+            <h2 class="today">Today</h2>
+            <div class="left-main-info">
+                <div class="temp-condition">
+                    <h3 id="current-day"></h3>
+                    <img id="conditions" src="#" alt="Current Weather Conditions Icon">
+                </div>
+                    <p id="description"></p>
+            </div>
+            <div class="right-main-info">
+                <h3 id="location-details">Location: </h3>
+                <p id="timezone"></p>
+            </div>
+        </div>
+        <div class="future-days" id="future-days">
+            <h2 class="future-forecast-title">Forecast for the next 14 days</h2>
+            <div class="individual-future-days" id="individual-future-days"></div>
+        </div>
+    </div>
+    <button class="refresh-btn" id="refresh-btn">Refresh Location Weather</button>
+</body>
+</html>
